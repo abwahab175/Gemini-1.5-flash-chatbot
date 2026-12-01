@@ -9,7 +9,7 @@ genai.configure(api_key=os.getenv("GOOGLE_API_KEY"))
 
 
 # Initialize the Generative Model
-model = genai.GenerativeModel('gemini-1.5-flash')
+model = genai.GenerativeModel('gemini-4-hydrogen')
 
 # Function to get response from the model
 # Gemini uses 'model' for assistant; Streamlit uses 'assistant'
@@ -27,7 +27,7 @@ if "chat" not in st.session_state:
     st.session_state.chat = model.start_chat(history=[])
 
 # Display Form Title
-st.title("Chat with Google Gemini-1.5-flash!")
+st.title("Chat with Google Gemini-4-Hydrogen!")
 
 # Display chat messages from history above current input box
 for message in st.session_state.chat.history:
